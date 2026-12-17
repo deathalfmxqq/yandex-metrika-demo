@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Путешествий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">TravelGuide</div>
+            <ul class="nav-links">
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#destinations">Направления</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="hero">
+            <h1>Откройте для себя новые горизонты</h1>
+            <p>Лучшие авторские маршруты по самым живописным уголкам планеты.</p>
+            <button id="promo-btn" class="btn">Получить скидку 10%</button>
+            <p id="promo-message" class="hidden"></p>
+        </section>
+
+        <section id="destinations" class="cards-section">
+            <h2>Популярные направления</h2>
+            <div class="cards-container">
+                <article class="card">
+                    <img src="images/mountain.svg.jpg" alt="Горный поход">
+                    <h3>Горные вершины</h3>
+                    <p>Незабываемые треккинг-маршруты и чистый горный воздух.</p>
+                    <button class="btn book-btn" data-place="Горные вершины">Забронировать</button>
+                </article>
+
+                <article class="card">
+                    <img src="images/sea.svg.jpg" alt="Морской отдых">
+                    <h3>Лазурный берег</h3>
+                    <p>Спокойный отдых на побережье и морские прогулки на яхте.</p>
+                    <button class="btn book-btn" data-place="Лазурный берег">Забронировать</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <p>© 2026 TravelGuide. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
